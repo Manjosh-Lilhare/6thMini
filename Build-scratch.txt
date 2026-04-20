@@ -1,0 +1,56 @@
+step1:
+    Create the folder of project *INSIDE C DRIVE* (due to production issues it is better to make it in c drive)
+step2:
+    install required libraries using
+        {
+            npm install @react-navigation/native
+            npm install @react-navigation/native-stack
+            npm install react-native-screens react-native-safe-area-context
+        }
+    for expo installation
+        {
+            npm install expo
+        }
+    for firebase as well as we are going to use firebase
+        {
+            npm install firebase
+        }
+    for google singin api(as we are going to use google authenticatio native compatible)
+        {
+            npm install @react-native-google-signin/google-signin
+        }
+    for axios
+        {
+            npm install axios
+        }
+
+step3:
+    as we are going to create android app we need to install android studio (not expo as it has some issues)
+    make sure you have installed Android studio application
+    now convert app into native app
+        {
+            npx expo prebuild --clean
+            if the ask
+            Android package name?
+            use something simple(e.g. com.mentalcare-app.app) which will create android folder
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ip change
+    ChatScreen 
+    api.js
+
+web client id 
+    AuthScreen

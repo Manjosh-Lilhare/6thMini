@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+mentalcareenv/
+
+# Node
+node_modules/
+
+# Expo
+.expo/
+dist/
+
+# Secrets
+.env
+backend/.env
+
+# OS
+.DS_Store
+Thumbs.db
